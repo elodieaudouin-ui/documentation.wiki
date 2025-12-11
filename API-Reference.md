@@ -16,6 +16,12 @@ classDiagram
         +string title
         +boolean completed
         +complete()
-    }
     User "1" --> "*" Task : owns
+    }
+    class Categorie {
+        +int id
+        +string title
+        +complete()
+    }
+    categorie "1" --> "*" Task  : owns
 ```
